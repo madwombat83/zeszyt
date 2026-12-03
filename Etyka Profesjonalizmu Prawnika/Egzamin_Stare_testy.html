@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etyka profesjonalizmu prawnika: stare testy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_zeszyt/zeszyt.css">
+<script>try{var p=JSON.parse(localStorage.getItem("zeszyt.paper"));if(p)document.documentElement.setAttribute("data-paper",p);var t=JSON.parse(localStorage.getItem("zeszyt.theme"));if(t&&t!=="auto")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body>
+<header class="toolbar">
+  <div class="crumbs"><a href="../index.html">Zeszyt</a> <span>/</span> <a href="index.html">Etyka profesjonalizmu prawnika</a> <span>/</span> Stare testy</div>
+  <div class="switch" id="paper-switch"><b>Tło:</b></div>
+  <div class="switch" id="theme-switch"><b>Motyw:</b></div>
+</header>
+
+<main class="page">
+  <h1>Stare testy <span class="egz">EGZ</span></h1>
+  <p class="subtitle">Etyka profesjonalizmu prawnika · rocznik 2025/26 · 25 pytań zamkniętych</p>
+  <div class="box egz-box">
+<p><b>Źródła:</b> jeden test w Formularzach Google („Test”, suma punktów: 25, 25 pytań jednokrotnego wyboru po 1 pkt).</p>
+<ul>
+<li>34 zdjęcia ekranu laptopa z edytorem formularza prowadzącego (widok „Klucz odpowiedzi”, ✓ przy poprawnej opcji). Niebieskie podświetlenie tekstu w edytorze to tylko zaznaczenie kursorem, nie odpowiedź.</li>
+<li>Nagranie (24 fragmenty): kopia odpowiedzi jednego studenta z e-maila, bez oceny.</li>
+</ul>
+<p><b>Unikalnych pytań:</b> 25 (cały test). Klucz prowadzącego jest dostępny dla wszystkich 25 pytań.</p>
+<ul>
+<li>✅ poprawna odpowiedź</li>
+<li>❌ odpowiedź błędna (wybrana przez studenta, sprzeczna z kluczem)</li>
+<li>(uzup.) brakujący fragment uzupełniony z innego ujęcia lub z kontekstu</li>
+</ul>
+<p><b>Wskazówka do testu:</b> w 12 z 25 pytań poprawna jest opcja zbiorcza („Wszystkie odpowiedzi są prawdziwe/poprawne”, „Obie odpowiedzi są prawdziwe”, „Cechy charakteru i zachowanie”) albo najpełniejsza opcja.</p>
+<p>---</p>
+  </div>
+  <div class="box"><p><b>Znaczniki w wyjaśnieniach:</b> 🔑 klucz prowadzącego · ✔️ zaliczone 1/1 · 🖍️ zaznaczył student (sprawdzone) · 🤔 brak zaznaczenia, odpowiedź dopisana z wiedzy · ⚠️ wątpliwe albo źródła się różnią. Tu: 0 × 🤔, 1 × ⚠️.</p>
+  <p><a href="#test">Test</a> (wszystkie pytania zamknięte, odpowiedź i wyjaśnienie po kliknięciu) · <a href="#fiszki-sekcja">Fiszki</a> (pytanie → odpowiedź, filtr po temacie)</p></div>
+
+  <!-- ================= FISZKI ================= -->
+  <h2 id="fiszki-sekcja">Fiszki</h2>
+  <p class="muted">Kliknij kartę albo naciśnij spację, żeby ją odwrócić. Strzałki ← → przełączają karty.</p>
+  <div id="fiszki"></div>
+
+  <!-- ================= TEST ================= -->
+  <h2 id="test">Mini-test</h2>
+  <p class="quiz-score" id="quiz-score">Kliknij odpowiedź.</p>
+  <div class="quiz" id="quiz"></div>
+  <button type="button" class="quiz-reset" id="quiz-reset">↺ Od nowa</button>
+
+  <footer>Źródło: zdjęcia testów i formularzy z rocznika 2025/26, przepisane 3.12.2026. Odpowiedzi 🤔 sprawdź z wykładem.</footer>
+</main>
+
+<script>
+window.FISZKI = [
+ {
+  "tag": "Etyka ogólna i główne podejścia etyczne",
+  "q": "Etykę w sensie ogólnym można rozumieć jako:",
+  "a": "Naukę o moralności/dyscyplinę filozoficzną zajmująca się moralnością <small>🔑</small>"
+ },
+ {
+  "tag": "Etyka ogólna i główne podejścia etyczne",
+  "q": "Główne podejścia do etyki:",
+  "a": "Wszystkie odpowiedzi są poprawne <small>🔑</small>"
+ },
+ {
+  "tag": "Etyka ogólna i główne podejścia etyczne",
+  "q": "Specyfikę utylitaryzmu może najogólniej wyrazić następująca zasada:",
+  "a": "Maksymalizacja szczęścia jak największej liczby ludzi <small>🔑</small>"
+ },
+ {
+  "tag": "Etyka ogólna i główne podejścia etyczne",
+  "q": "Specyfikę podejścia deontologicznego w podstawowym ujęciu wyraża:",
+  "a": "Uznanie istnienia czynów, które są złe albo dobre same w sobie, bez względu na skutki, które wywołują <small>🔑</small>"
+ },
+ {
+  "tag": "Etyka ogólna i główne podejścia etyczne",
+  "q": "Do założeń etyki cnót zaliczymy:",
+  "a": "Wszystkie odpowiedzi są prawdziwe <small>🔑</small>"
+ },
+ {
+  "tag": "Etyka ogólna i główne podejścia etyczne",
+  "q": "Etyka obowiązków to:",
+  "a": "Przykład współczesnego podejścia deontologicznego <small>🔑</small>"
+ },
+ {
+  "tag": "Etyka ogólna i główne podejścia etyczne",
+  "q": "Celem prawa w myśli Immanuela Kanta było:",
+  "a": "Zapewnienie współistnienia indywidualnych wolności, państwo celów i kres prawa pozytywnego <small>🔑</small>"
+ },
+ {
+  "tag": "Etyka ogólna i główne podejścia etyczne",
+  "q": "Istnienie skodyfikowanych etyk zawodowych:",
+  "a": "Jest przedmiotem dyskusji <small>🔑</small>"
+ },
+ {
+  "tag": "Zawody zaufania publicznego (art. 17 Konstytucji, orzecznictwo TK)",
+  "q": "Z art. 17 ust. 1 Konstytucji RP wynika:",
+  "a": "Upoważnienie dla ustawodawcy do tworzenia samorządów zawodów zaufania publicznego <small>🔑</small>"
+ },
+ {
+  "tag": "Zawody zaufania publicznego (art. 17 Konstytucji, orzecznictwo TK)",
+  "q": "Na podstawie art. 17 ust. 1 Konstytucji RP:",
+  "a": "W przypadku zakwalifikowania zawodu jako zawodu zaufania publicznego, ustawodawca jest zobowiązany utworzyć korporację zawodową, jednak w przedmiocie samego statusu zawodu zaufania publicznego dysponuje uznaniem <small>🔑</small>"
+ },
+ {
+  "tag": "Zawody zaufania publicznego (art. 17 Konstytucji, orzecznictwo TK)",
+  "q": "Pojęcie zaufania publicznego zostało wypracowane przede wszystkim na kanwie:",
+  "a": "Orzecznictwa TK <small>🔑</small>"
+ },
+ {
+  "tag": "Zawody zaufania publicznego (art. 17 Konstytucji, orzecznictwo TK)",
+  "q": "Na zaufanie publiczne składają się zgodnie z wyrokiem TK, sygn. P 21/02:",
+  "a": "Wszystkie odpowiedzi są prawdziwe <small>🔑</small>"
+ },
+ {
+  "tag": "Adwokaci i radcowie prawni: korporacje, wpis na listę",
+  "q": "Przynależność do korporacji adwokackiej/radcowskiej:",
+  "a": "Jest obligatoryjna <small>🔑</small>"
+ },
+ {
+  "tag": "Adwokaci i radcowie prawni: korporacje, wpis na listę",
+  "q": "Podobieństwa w zakresie zadań korporacji adwokackiej i radcowskiej obejmują:",
+  "a": "Wszystkie odpowiedzi są prawdziwe <small>🔑</small>"
+ },
+ {
+  "tag": "Adwokaci i radcowie prawni: korporacje, wpis na listę",
+  "q": "Podstawowe warunki ustawowe wpisu na listę radców prawnych:",
+  "a": "Wszystkie odpowiedzi są prawdziwe <small>🔑</small>"
+ },
+ {
+  "tag": "Adwokaci i radcowie prawni: korporacje, wpis na listę",
+  "q": "Na rękojmię prawidłowego wykonywania zawodu składają się:",
+  "a": "Cechy charakteru i zachowanie <small>🔑</small>"
+ },
+ {
+  "tag": "Adwokaci i radcowie prawni: korporacje, wpis na listę",
+  "q": "Na nieskazitelność charakteru kandydata do wykonywania zawodu składają się:",
+  "a": "Wszystkie odpowiedzi są prawdziwe <small>🔑</small>"
+ },
+ {
+  "tag": "Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne",
+  "q": "Do cech profesji adwokackiej zaliczamy:",
+  "a": "Obie odpowiedzi są prawdziwe <small>🔑</small>"
+ },
+ {
+  "tag": "Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne",
+  "q": "Zdanie: „Samodzielność pracy adwokata oznacza, że to jego czynności procesowe wyznaczają treść stosunku prawnoprocesowego łączącego strony postępowania z sądem i nie ma potrzeby wspierania własnego stanowiska adwokata stanowiskiem reprezentowanej strony, tym niemniej nie jest sprzeczne z prawem posiłkowanie się w ramach własnej czynności procesowej, poglądami wyrażanymi samodzielnie przez stronę” jest:",
+  "a": "Jest prawdziwe <small>🔑</small>"
+ },
+ {
+  "tag": "Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne",
+  "q": "Do form prawnych wykonywania profesji adwokata zaliczamy:",
+  "a": "Fałszywa jest odpowiedź: „Stosunek pracy, stosunek cywilnoprawny, kancelarię adwokacką” <small>🔑</small>"
+ },
+ {
+  "tag": "Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne",
+  "q": "Wolność wypowiedzi i immunitet są właściwe:",
+  "a": "Radcom prawnym i adwokatom <small>🔑</small>"
+ },
+ {
+  "tag": "Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne",
+  "q": "Wystąpienia publiczne dotyczące toczącego się postępowania:",
+  "a": "Wszystkie odpowiedzi są prawdziwe <small>🔑</small>"
+ },
+ {
+  "tag": "Tajemnica zawodowa",
+  "q": "Obowiązek dochowania tajemnicy zawodowej przez radcę prawnego lub adwokata:",
+  "a": "Wynika m. in. z ustaw i regulacji etycznych <small>🔑</small>"
+ },
+ {
+  "tag": "Tajemnica zawodowa",
+  "q": "Art. 3 u.r.pr. i art. 6 Pr. adw. w przedmiocie obowiązku dochowania tajemnicy zawodowej przez radców prawnych i adwokatów są:",
+  "a": "W praktyce identyczne <small>🔑</small>"
+ },
+ {
+  "tag": "Tajemnica zawodowa",
+  "q": "Dokumentami zawierającymi materię objętą tajemnicą radcowską będą:",
+  "a": "Wszelkie dokumenty, pisma, notatki związane z przedmiotem świadczonej pomocy prawnej, jak również z jej udzielaniem <small>🔑</small>"
+ }
+];
+window.QUIZ = [
+ {
+  "q": "<small class=\"muted\">Etyka ogólna i główne podejścia etyczne</small><br>Etykę w sensie ogólnym można rozumieć jako:",
+  "o": [
+   "Naukę o moralności/dyscyplinę filozoficzną zajmująca się moralnością",
+   "Naukę o prawidłowym postępowaniu",
+   "Naukę o normatywnych podstawach postępowania jednostki",
+   "Zbiór zasad wymyślonych przez człowieka."
+  ],
+  "c": 0,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Etyka ogólna i główne podejścia etyczne</small><br>Główne podejścia do etyki:",
+  "o": [
+   "Utylitaryzm",
+   "Deontologia",
+   "Etyka cnót",
+   "Wszystkie odpowiedzi są poprawne"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Etyka ogólna i główne podejścia etyczne</small><br>Specyfikę utylitaryzmu może najogólniej wyrazić następująca zasada:",
+  "o": [
+   "Maksymalizacja szczęścia jak największej liczby ludzi",
+   "Maksymalizacja przyjemności",
+   "Maksymalizacja korzyści",
+   "Zasada maksimum dobrobytu"
+  ],
+  "c": 0,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Etyka ogólna i główne podejścia etyczne</small><br>Specyfikę podejścia deontologicznego w podstawowym ujęciu wyraża:",
+  "o": [
+   "Imperium powinności",
+   "Uznanie istnienia czynów, które są złe albo dobre same w sobie, bez względu na skutki, które wywołują",
+   "Ius Kantum",
+   "Imperatyw kategoryczny"
+  ],
+  "c": 1,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Etyka ogólna i główne podejścia etyczne</small><br>Do założeń etyki cnót zaliczymy:",
+  "o": [
+   "Niechęć do poszukiwania szczęścia w dobrach doczesnych",
+   "Roztropność",
+   "Podkreślanie znaczenia nastawienia psychicznego do rzeczywistości",
+   "Wszystkie odpowiedzi są prawdziwe"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Etyka ogólna i główne podejścia etyczne</small><br>Etyka obowiązków to:",
+  "o": [
+   "Przykład współczesnego podejścia deontologicznego",
+   "Przykład etyki zawodowej",
+   "Synonim etyki zawodów zaufania publicznego",
+   "Wszystkie odpowiedzi są prawdziwe"
+  ],
+  "c": 0,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Etyka ogólna i główne podejścia etyczne</small><br>Celem prawa w myśli Immanuela Kanta było:",
+  "o": [
+   "Porządkowanie zasad sprawiedliwości społecznej",
+   "Zapewnienie współistnienia indywidualnych wolności",
+   "Państwo celów i kres prawa pozytywnego",
+   "Zapewnienie współistnienia indywidualnych wolności, państwo celów i kres prawa pozytywnego"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Etyka ogólna i główne podejścia etyczne</small><br>Istnienie skodyfikowanych etyk zawodowych:",
+  "o": [
+   "Nie budzi zastrzeżeń",
+   "Jest powszechnie podważane",
+   "Jest przedmiotem dyskusji",
+   "Wszystkie odpowiedzi są fałszywe"
+  ],
+  "c": 2,
+  "w": "🔑 klucz odpowiedzi prowadzącego. (Na zdjęciu ✓ stoi między c i d, bliżej c; student w nagraniu też wybrał c.)"
+ },
+ {
+  "q": "<small class=\"muted\">Zawody zaufania publicznego (art. 17 Konstytucji, orzecznictwo TK)</small><br>Z art. 17 ust. 1 Konstytucji RP wynika:",
+  "o": [
+   "Upoważnienie dla ustawodawcy do tworzenia samorządów zawodów zaufania publicznego",
+   "Nakaz dla ustawodawcy w przedmiocie tworzenia zawodów zaufania publicznego dla realizacji wskazanych tam celów",
+   "Wszystkie odpowiedzi są prawdziwe",
+   "Wszystkie odpowiedzi są fałszywe"
+  ],
+  "c": 0,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Zawody zaufania publicznego (art. 17 Konstytucji, orzecznictwo TK)</small><br>Na podstawie art. 17 ust. 1 Konstytucji RP:",
+  "o": [
+   "Ustawodawca dysponuje uznaniem w przedmiocie kwalifikowania zawodu jako profesji",
+   "W przypadku uznania zawodu za zawód zaufania publicznego jest zobowiązany utworzyć korporację zawodową",
+   "W przypadku zakwalifikowania zawodu jako zawodu zaufania publicznego, ustawodawca jest zobowiązany utworzyć korporację zawodową, jednak w przedmiocie samego statusu zawodu zaufania publicznego dysponuje uznaniem",
+   "Fałszywa jest odpowiedź: „Ustawodawca dysponuje uznaniem w przedmiocie kwalifikowania zawodu jako profesji”"
+  ],
+  "c": 2,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Zawody zaufania publicznego (art. 17 Konstytucji, orzecznictwo TK)</small><br>Pojęcie zaufania publicznego zostało wypracowane przede wszystkim na kanwie:",
+  "o": [
+   "Orzecznictwa TK",
+   "Orzecznictwa SN",
+   "Orzecznictwa NSA",
+   "Wszystkie odpowiedzi są prawdziwe"
+  ],
+  "c": 0,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Zawody zaufania publicznego (art. 17 Konstytucji, orzecznictwo TK)</small><br>Na zaufanie publiczne składają się zgodnie z wyrokiem TK, sygn. P 21/02:",
+  "o": [
+   "Przekonanie o dobrej woli wykonującego zawód",
+   "Właściwa motywacja",
+   "Należyta staranność zawodowa i wiara w przestrzeganie wartości zawodowych",
+   "Wszystkie odpowiedzi są prawdziwe"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Adwokaci i radcowie prawni: korporacje, wpis na listę</small><br>Przynależność do korporacji adwokackiej/radcowskiej:",
+  "o": [
+   "Jest fakultatywna",
+   "Jest obligatoryjna",
+   "Zależy od przepisów dotyczących przedmiotowych korporacji",
+   "Zależy od woli przedstawiciela stanu radcowskiego lub adwokackiego"
+  ],
+  "c": 1,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Adwokaci i radcowie prawni: korporacje, wpis na listę</small><br>Podobieństwa w zakresie zadań korporacji adwokackiej i radcowskiej obejmują:",
+  "o": [
+   "Zapewnienie warunków do wykonywania ustawowych zadań, przygotowywanie aplikantów i nadzór nad należytym wykonywaniem zawodu przez osoby wykonujące przedmiotowe profesje i aplikantów",
+   "Przygotowanie i doskonalenie zawodowe aplikantów",
+   "Współdziałanie z jednostkami samorządu terytorialnego w zapewnianiu udzielania nieodpłatnej pomocy [prawnej] (uzup.)",
+   "Wszystkie odpowiedzi są prawdziwe"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Adwokaci i radcowie prawni: korporacje, wpis na listę</small><br>Podstawowe warunki ustawowe wpisu na listę radców prawnych:",
+  "o": [
+   "Są w praktyce identyczne jak u adwokatów",
+   "Występują drobne różnice redakcyjne wobec regulacji traktujących o adwokaturze",
+   "W jednym i drugim przypadku jednymi z warunków są nieskazitelny charakter oraz dawanie rękojmi prawidłowego wykonywania zawodu swym dotychczasowym postępowaniem",
+   "Wszystkie odpowiedzi są prawdziwe"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Adwokaci i radcowie prawni: korporacje, wpis na listę</small><br>Na rękojmię prawidłowego wykonywania zawodu składają się:",
+  "o": [
+   "Cechy charakteru",
+   "Zachowanie",
+   "Drobiazgowa ocena sylwetki kandydata z uwzględnieniem wszystkich jednostkowych zachowań z jego życia",
+   "Cechy charakteru i zachowanie"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Adwokaci i radcowie prawni: korporacje, wpis na listę</small><br>Na nieskazitelność charakteru kandydata do wykonywania zawodu składają się:",
+  "o": [
+   "Uczciwość w życiu prywatnym i zawodowym, uczynność, pracowitość",
+   "Poczucie odpowiedzialności za własne słowa i czyny, stanowczość, odwaga cywilna",
+   "Samokrytycyzm, umiejętność zgodnego współżycia z otoczeniem",
+   "Wszystkie odpowiedzi są prawdziwe"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne</small><br>Do cech profesji adwokackiej zaliczamy:",
+  "o": [
+   "Samodzielność",
+   "Niezależność",
+   "Obie odpowiedzi są prawdziwe",
+   "Obie odpowiedzi są fałszywe"
+  ],
+  "c": 2,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne</small><br>Zdanie: „Samodzielność pracy adwokata oznacza, że to jego czynności procesowe wyznaczają treść stosunku prawnoprocesowego łączącego strony postępowania z sądem i nie ma potrzeby wspierania własnego stanowiska adwokata stanowiskiem reprezentowanej strony, tym niemniej nie jest sprzeczne z prawem posiłkowanie się w ramach własnej czynności procesowej, poglądami wyrażanymi samodzielnie przez stronę” jest:",
+  "o": [
+   "Jest prawdziwe",
+   "Jest fałszywe",
+   "Zależy od przypadku",
+   "Jest fałszywe w części „i nie ma potrzeby wspierania własnego stanowiska adwokata stanowiskiem reprezentowanej strony, tym niemniej nie jest sprzeczne z prawem, posiłkowanie się w ramach własnej czynności procesowej, poglądami wyrażanymi samodzielnie przez stronę”"
+  ],
+  "c": 0,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne</small><br>Do form prawnych wykonywania profesji adwokata zaliczamy:",
+  "o": [
+   "Stosunek pracy, stosunek cywilnoprawny, kancelarię adwokacką",
+   "Kancelarię adwokacką",
+   "Zespół adwokacki",
+   "Fałszywa jest odpowiedź: „Stosunek pracy, stosunek cywilnoprawny, kancelarię adwokacką”"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne</small><br>Wolność wypowiedzi i immunitet są właściwe:",
+  "o": [
+   "Radcom prawnym",
+   "Adwokatom",
+   "Radcom prawnym, adwokatom lub osobom wykonującym obydwie profesje",
+   "Radcom prawnym i adwokatom"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Wykonywanie zawodu: cechy, formy, wypowiedzi publiczne</small><br>Wystąpienia publiczne dotyczące toczącego się postępowania:",
+  "o": [
+   "Wchodzą w zakres czynności zawodowych adwokata (wybór studenta w nagraniu)",
+   "Wchodzą w zakres czynności zawodowych radcy prawnego",
+   "Wszystkie odpowiedzi są prawdziwe",
+   "Wszystkie odpowiedzi są fałszywe"
+  ],
+  "c": 2,
+  "w": "🔑 klucz odpowiedzi prowadzącego. ❌ a) zaznaczone w źródle, ale błędne ⚠️ Student w nagraniu wybrał a), a klucz prowadzącego (3 zdjęcia) wskazuje c). Wygrywa klucz: dotyczy to obu zawodów. W wersji formularza ze studenckiej kopii opcja b) miała treść tylko „f” (literówka prowadzącego, poprawiona później)."
+ },
+ {
+  "q": "<small class=\"muted\">Tajemnica zawodowa</small><br>Obowiązek dochowania tajemnicy zawodowej przez radcę prawnego lub adwokata:",
+  "o": [
+   "Jest unormowany różnie dla przedstawicieli stanu radcowskiego i adwokackiego",
+   "Nie jest chroniony przez żadne sankcje",
+   "Jest fikcją prawną",
+   "Wynika m. in. z ustaw i regulacji etycznych"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Tajemnica zawodowa</small><br>Art. 3 u.r.pr. i art. 6 Pr. adw. w przedmiocie obowiązku dochowania tajemnicy zawodowej przez radców prawnych i adwokatów są:",
+  "o": [
+   "W praktyce identyczne",
+   "Znacznie różnią się redakcyjne [sic]",
+   "Są różne zarówno redakcyjnie, jak i merytorycznie",
+   "Przepisy te nie dotyczą obowiązku dochowania tajemnicy zawodowej"
+  ],
+  "c": 0,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ },
+ {
+  "q": "<small class=\"muted\">Tajemnica zawodowa</small><br>Dokumentami zawierającymi materię objętą tajemnicą radcowską będą:",
+  "o": [
+   "Wszelkie dokumenty, pisma, notatki związane z wykonywaniem zawodu radcy prawnego",
+   "Wszelkie dokumenty związane z przedmiotem świadczonej pomocy prawnej",
+   "Wszelkie dokumenty, pisma, notatki związane z przedmiotem świadczonej pomocy prawnej, jak również z jej udzielaniem",
+   "Wszystkie odpowiedzi są fałszywe"
+  ],
+  "c": 2,
+  "w": "🔑 klucz odpowiedzi prowadzącego."
+ }
+];
+</script>
+<script src="../_zeszyt/zeszyt.js"></script>
+</body>
+</html>

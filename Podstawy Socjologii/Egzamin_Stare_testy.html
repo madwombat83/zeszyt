@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podstawy socjologii: stare testy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_zeszyt/zeszyt.css">
+<script>try{var p=JSON.parse(localStorage.getItem("zeszyt.paper"));if(p)document.documentElement.setAttribute("data-paper",p);var t=JSON.parse(localStorage.getItem("zeszyt.theme"));if(t&&t!=="auto")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body>
+<header class="toolbar">
+  <div class="crumbs"><a href="../index.html">Zeszyt</a> <span>/</span> <a href="index.html">Podstawy socjologii</a> <span>/</span> Stare testy</div>
+  <div class="switch" id="paper-switch"><b>Tło:</b></div>
+  <div class="switch" id="theme-switch"><b>Motyw:</b></div>
+</header>
+
+<main class="page">
+  <h1>Stare testy <span class="egz">EGZ</span></h1>
+  <p class="subtitle">Podstawy socjologii · rocznik 2025/26 · 10 pytań zamkniętych</p>
+  <div class="box egz-box">
+<p><b>Źródła:</b> 7 zdjęć ekranu (rok 2025/26) z jednego formularza Google „Blank Quiz” (domena Collegium Witelona). Opis testu: jedna właściwa odpowiedź na pytanie, 10 pytań po 1 punkt, limit 5 minut.</p>
+<ul>
+<li>5 zdjęć z wynikami różnych osób (jedno z sumą 8/10), część z polem „Poprawna odpowiedź”,</li>
+<li>2 zdjęcia pustego formularza (bez zaznaczeń, posłużyły do uzupełnienia treści i opcji).</li>
+</ul>
+<p>Pytania powtarzają się na kilku zdjęciach, a po połączeniu dają komplet 10 pytań testu.</p>
+<p><b>Unikalnych pytań: 10.</b></p>
+<p>---</p>
+  </div>
+  <div class="box"><p><b>Znaczniki w wyjaśnieniach:</b> 🔑 klucz prowadzącego · ✔️ zaliczone 1/1 · 🖍️ zaznaczył student (sprawdzone) · 🤔 brak zaznaczenia, odpowiedź dopisana z wiedzy · ⚠️ wątpliwe albo źródła się różnią. Tu: 1 × 🤔, 1 × ⚠️.</p>
+  <p><a href="#test">Test</a> (wszystkie pytania zamknięte, odpowiedź i wyjaśnienie po kliknięciu) · <a href="#fiszki-sekcja">Fiszki</a> (pytanie → odpowiedź, filtr po temacie)</p></div>
+
+  <!-- ================= FISZKI ================= -->
+  <h2 id="fiszki-sekcja">Fiszki</h2>
+  <p class="muted">Kliknij kartę albo naciśnij spację, żeby ją odwrócić. Strzałki ← → przełączają karty.</p>
+  <div id="fiszki"></div>
+
+  <!-- ================= TEST ================= -->
+  <h2 id="test">Mini-test</h2>
+  <p class="quiz-score" id="quiz-score">Kliknij odpowiedź.</p>
+  <div class="quiz" id="quiz"></div>
+  <button type="button" class="quiz-reset" id="quiz-reset">↺ Od nowa</button>
+
+  <footer>Źródło: zdjęcia testów i formularzy z rocznika 2025/26, przepisane 3.12.2026. Odpowiedzi 🤔 sprawdź z wykładem.</footer>
+</main>
+
+<script>
+window.FISZKI = [
+ {
+  "tag": "Socjologia jako nauka",
+  "q": "Które stwierdzenie jest adekwatne wobec pojęcia „wyobraźnia socjologiczna”?",
+  "a": "życie jednostki jest pochodną mechanizmów społecznych <small>✔️</small>"
+ },
+ {
+  "tag": "Socjalizacja",
+  "q": "Socjalizacja pierwotna kształtuje przede wszystkim:",
+  "a": "system wartości jednostki <small>✔️</small>"
+ },
+ {
+  "tag": "Socjalizacja",
+  "q": "Końcowa faza socjalizacji pierwotnej wiąże się z zagadnieniem:",
+  "a": "uogólnionego innego <small>✔️</small>"
+ },
+ {
+  "tag": "Socjalizacja",
+  "q": "Socjalizacja wtórna może przypominać socjalizację pierwotną w sytuacji:",
+  "a": "uczeniu się bycia niszowym artystą <small>🔑</small>"
+ },
+ {
+  "tag": "Role, wartości i kultura",
+  "q": "Rola w ujęciu interakcyjnym to pojęcie charakteryzowane przede wszystkim poprzez:",
+  "a": "odgrywanie roli <small>✔️</small>"
+ },
+ {
+  "tag": "Role, wartości i kultura",
+  "q": "Wartości autoteliczne to:",
+  "a": "wartości same dla siebie <small>✔️</small>"
+ },
+ {
+  "tag": "Role, wartości i kultura",
+  "q": "Kontrkultura to:",
+  "a": "dążenie do zmiany wzorców kulturowych <small>✔️</small>"
+ },
+ {
+  "tag": "Grupa społeczna",
+  "q": "Spójność grupy wiąże się z:",
+  "a": "strukturą socjometryczną <small>✔️</small>"
+ },
+ {
+  "tag": "Grupa społeczna",
+  "q": "Bezpieczny poziom spójności grupy wiąże się z:",
+  "a": "osobą lidera w grupie <small>🤔</small>"
+ },
+ {
+  "tag": "Kontrola społeczna",
+  "q": "Kontrola społeczna to:",
+  "a": "ogół środków, których można użyć wobec niesubordynowanych jednostek <small>🔑</small>"
+ }
+];
+window.QUIZ = [
+ {
+  "q": "<small class=\"muted\">Socjologia jako nauka</small><br>Które stwierdzenie jest adekwatne wobec pojęcia „wyobraźnia socjologiczna”?",
+  "o": [
+   "jednostka odpowiada za swoje wybory",
+   "życie jednostki jest pochodną mechanizmów społecznych",
+   "jednostka powinna być aktywna społecznie",
+   "jednostka zawsze może zmienić sytuację społeczną"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1). (C. W. Mills: łączenie losu jednostki z procesami społecznymi)"
+ },
+ {
+  "q": "<small class=\"muted\">Socjalizacja</small><br>Socjalizacja pierwotna kształtuje przede wszystkim:",
+  "o": [
+   "rodzinę",
+   "system wartości jednostki",
+   "ważną rolę społeczną jednostki",
+   "wiele ról społecznych"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Socjalizacja</small><br>Końcowa faza socjalizacji pierwotnej wiąże się z zagadnieniem:",
+  "o": [
+   "znaczącego innego",
+   "nowego innego",
+   "uogólnionego innego",
+   "mniej znaczącego innego"
+  ],
+  "c": 2,
+  "w": "✔️ zaliczone w wynikach (1/1). (G. H. Mead; znaczący inni to początek socjalizacji)"
+ },
+ {
+  "q": "<small class=\"muted\">Socjalizacja</small><br>Socjalizacja wtórna może przypominać socjalizację pierwotną w sytuacji:",
+  "o": [
+   "emigracji do kraju o innej kulturze",
+   "uczeniu się bycia specjalistą w nowej dziedzinie",
+   "przebywania w otoczeniu zupełnie nowych osób",
+   "uczeniu się bycia niszowym artystą"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego. (Berger i Luckmann: socjalizacja wtórna wymagająca silnej identyfikacji emocjonalnej, np. bycie artystą, przypomina pierwotną) ❌ a) zaznaczone w źródle, ale błędne (0/1 na dwóch zdjęciach) Pułapka: „emigracja” wydaje się oczywista, ale klucz jej nie uznaje."
+ },
+ {
+  "q": "<small class=\"muted\">Role, wartości i kultura</small><br>Rola w ujęciu interakcyjnym to pojęcie charakteryzowane przede wszystkim poprzez:",
+  "o": [
+   "obowiązki roli",
+   "oczekiwania roli",
+   "prawa roli",
+   "odgrywanie roli"
+  ],
+  "c": 3,
+  "w": "✔️ zaliczone w wynikach (1/1). (w ujęciu strukturalnym rola to oczekiwania; w interakcyjnym to jej odgrywanie)"
+ },
+ {
+  "q": "<small class=\"muted\">Role, wartości i kultura</small><br>Wartości autoteliczne to:",
+  "o": [
+   "wartości same dla siebie",
+   "wartości powszechne",
+   "wartości powszechnie realizowane",
+   "wartości powszechnie uznawane"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1). (cenne same w sobie; przeciwieństwo wartości instrumentalnych)"
+ },
+ {
+  "q": "<small class=\"muted\">Role, wartości i kultura</small><br>Kontrkultura to:",
+  "o": [
+   "dążenie do podkreślenia specyfiki wzorów kulturowych",
+   "dążenie do zmiany wzorców kulturowych",
+   "dążenie do łamania powszechnych norm społecznych",
+   "dążenie do wzmacniania wzorów i norm kulturowych"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Grupa społeczna</small><br>Spójność grupy wiąże się z:",
+  "o": [
+   "strukturą przywództwa",
+   "strukturą komunikacji",
+   "strukturą socjometryczną",
+   "strukturą władzy"
+  ],
+  "c": 2,
+  "w": "✔️ zaliczone w wynikach (1/1). (sympatie i antypatie między członkami)"
+ },
+ {
+  "q": "<small class=\"muted\">Grupa społeczna</small><br>Bezpieczny poziom spójności grupy wiąże się z:",
+  "o": [
+   "osobą lidera w grupie",
+   "dezindywidualizacją",
+   "atomizacją",
+   "strukturą grupy"
+  ],
+  "c": 0,
+  "w": "🤔 brak zaznaczenia w źródle, odpowiedź dopisana z wiedzy. (przy zbyt wysokiej spójności grozi myślenie grupowe; zapobiega mu lider, który dopuszcza krytykę) ❌ d) zaznaczone w źródle, ale błędne (0/1) ⚠️ Pole „Poprawna odpowiedź” jest na zdjęciu ucięte. Wiadomo tylko, że d jest błędne. Dezindywidualizacja to skutek zbyt wysokiej spójności, a atomizacja zbyt niskiej, więc z pozostałych opcji najlepiej pasuje a. Mniej pewne."
+ },
+ {
+  "q": "<small class=\"muted\">Kontrola społeczna</small><br>Kontrola społeczna to:",
+  "o": [
+   "ogół kar nakładanych na obywateli",
+   "kontrola ze strony instytucji państwowych wobec wybranych jednostek",
+   "ogół norm, które należy respektować",
+   "ogół środków, których można użyć wobec niesubordynowanych jednostek"
+  ],
+  "c": 3,
+  "w": "🔑 klucz odpowiedzi prowadzącego. (także ✔️ 1/1 u innej osoby) ❌ b) zaznaczone w źródle, ale błędne (0/1)"
+ }
+];
+</script>
+<script src="../_zeszyt/zeszyt.js"></script>
+</body>
+</html>

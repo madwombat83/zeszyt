@@ -49,7 +49,7 @@
       good = done = 0; root.innerHTML = "";
       Q.forEach(item => {
         const d = document.createElement("div"); d.className = "qz";
-        d.innerHTML = `<p>${item.q}</p>` + item.o.map((o, i) => `<button type="button" data-i="${i}">${"ABCD"[i]}) ${o}</button>`).join("") + `<div class="why">${item.w}</div>`;
+        d.innerHTML = `<p>${item.q}</p>` + item.o.map((o, i) => `<button type="button" data-i="${i}">${"ABCDE"[i]}) ${o}</button>`).join("") + `<div class="why">${item.w}</div>`;
         d.addEventListener("click", e => {
           const b = e.target.closest("button"); if (!b || d.classList.contains("done")) return;
           const i = +b.dataset.i; d.classList.add("done"); done++;

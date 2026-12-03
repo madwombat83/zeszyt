@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filozofia: stare testy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_zeszyt/zeszyt.css">
+<script>try{var p=JSON.parse(localStorage.getItem("zeszyt.paper"));if(p)document.documentElement.setAttribute("data-paper",p);var t=JSON.parse(localStorage.getItem("zeszyt.theme"));if(t&&t!=="auto")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body>
+<header class="toolbar">
+  <div class="crumbs"><a href="../index.html">Zeszyt</a> <span>/</span> <a href="index.html">Filozofia</a> <span>/</span> Stare testy</div>
+  <div class="switch" id="paper-switch"><b>Tło:</b></div>
+  <div class="switch" id="theme-switch"><b>Motyw:</b></div>
+</header>
+
+<main class="page">
+  <h1>Stare testy <span class="egz">EGZ</span></h1>
+  <p class="subtitle">Filozofia · rocznik 2025/26 · 39 pytań zamkniętych</p>
+  <div class="box egz-box">
+<p><b>Źródło:</b> 17 zrzutów ekranu z iPada jednego formularza Google „Test z filozofii dla prawa rok 25/26” (Collegium Witelona, rok 2025/26), wynik <b>40/40</b>. Instrukcja testu: „Proszę zaznaczyć 1 odpowiedź”. Zrzuty się nakładają, więc po usunięciu powtórek zostało <b>39 unikalnych pytań</b> (38 z pełną treścią, 1 z uciętą treścią). Formularz miał 40 pytań, więc jedno pytanie nie trafiło na żaden zrzut (najpewniej między pytaniem o krytykę cywilizacji u Rousseau a pytaniem o cnoty chrześcijańskie i politykę).</p>
+<p>Każde pytanie było warte 1 pkt, a wynik to 40/40, więc <b>każda zaznaczona odpowiedź jest poprawna</b> (także tam, gdzie na danym zrzucie nie widać punktacji).</p>
+<ul>
+<li>✅ poprawna odpowiedź</li>
+</ul>
+<p>---</p>
+  </div>
+  <div class="box"><p><b>Znaczniki w wyjaśnieniach:</b> 🔑 klucz prowadzącego · ✔️ zaliczone 1/1 · 🖍️ zaznaczył student (sprawdzone) · 🤔 brak zaznaczenia, odpowiedź dopisana z wiedzy · ⚠️ wątpliwe albo źródła się różnią. Tu: 0 × 🤔, 0 × ⚠️.</p>
+  <p><a href="#test">Test</a> (wszystkie pytania zamknięte, odpowiedź i wyjaśnienie po kliknięciu) · <a href="#fiszki-sekcja">Fiszki</a> (pytanie → odpowiedź, filtr po temacie)</p></div>
+
+  <!-- ================= FISZKI ================= -->
+  <h2 id="fiszki-sekcja">Fiszki</h2>
+  <p class="muted">Kliknij kartę albo naciśnij spację, żeby ją odwrócić. Strzałki ← → przełączają karty.</p>
+  <div id="fiszki"></div>
+
+  <!-- ================= TEST ================= -->
+  <h2 id="test">Mini-test</h2>
+  <p class="quiz-score" id="quiz-score">Kliknij odpowiedź.</p>
+  <div class="quiz" id="quiz"></div>
+  <button type="button" class="quiz-reset" id="quiz-reset">↺ Od nowa</button>
+
+  <footer>Źródło: zdjęcia testów i formularzy z rocznika 2025/26, przepisane 3.12.2026. Odpowiedzi 🤔 sprawdź z wykładem.</footer>
+</main>
+
+<script>
+window.FISZKI = [
+ {
+  "tag": "Czym jest filozofia (początki, źródła, paradygmaty)",
+  "q": "Powstanie filozofii w Grecji zwykło obejmować się formułą?",
+  "a": "od mitu do logosu <small>✔️</small>"
+ },
+ {
+  "tag": "Czym jest filozofia (początki, źródła, paradygmaty)",
+  "q": "Jakie są źródła filozofii za Jaspersem?",
+  "a": "zdziwienie, zwątpienie, wstrząs <small>✔️</small>"
+ },
+ {
+  "tag": "Czym jest filozofia (początki, źródła, paradygmaty)",
+  "q": "Filozofia polityki to?",
+  "a": "refleksja nad tym, co polityczne <small>✔️</small>"
+ },
+ {
+  "tag": "Czym jest filozofia (początki, źródła, paradygmaty)",
+  "q": "„Przedmiotem zainteresowania jest całość rzeczywistości”, do którego paradygmatu przypiszemy to zdanie?",
+  "a": "ontologicznego <small>✔️</small>"
+ },
+ {
+  "tag": "Czym jest filozofia (początki, źródła, paradygmaty)",
+  "q": "Zwrot ku podmiotowi cechuje paradygmat?",
+  "a": "mentalistyczny <small>✔️</small>"
+ },
+ {
+  "tag": "Czym jest filozofia (początki, źródła, paradygmaty)",
+  "q": "Analizą różnych form dyskursu nie zajmuje się?",
+  "a": "ontologia i epistemologia <small>✔️</small>"
+ },
+ {
+  "tag": "Platon",
+  "q": "Kto rządzić powinien w idealnej polis według Platona?",
+  "a": "filozofowie <small>✔️</small>"
+ },
+ {
+  "tag": "Platon",
+  "q": "Co oznacza dla Platona państwo idealne?",
+  "a": "sprawiedliwe <small>✔️</small>"
+ },
+ {
+  "tag": "Platon",
+  "q": "Idealne państwo Platona winno działać dla?",
+  "a": "dobra i szczęścia całości <small>✔️</small>"
+ },
+ {
+  "tag": "Platon",
+  "q": "Idealną wspólnotę Platon widział jako ściśle powiązany system, który funkcjonuje jak?",
+  "a": "żywy organizm <small>✔️</small>"
+ },
+ {
+  "tag": "Platon",
+  "q": "Platon proponuje egalitarną koncepcję polityki?",
+  "a": "fałsz <small>✔️</small>"
+ },
+ {
+  "tag": "Starożytni Grecy a jednostka",
+  "q": "Czy u starożytnych Greków możemy mówić o wolności jednostek, tj. swobodach jednostkowych?",
+  "a": "nie <small>✔️</small>"
+ },
+ {
+  "tag": "Starożytni Grecy a jednostka",
+  "q": "Indywidualizm jest wynalazkiem nowożytności?",
+  "a": "prawda <small>✔️</small>"
+ },
+ {
+  "tag": "Machiavelli",
+  "q": "Do kogo przypiszemy te słowa: „Interes państwa jest najważniejszy, w jego imię władca może dopuścić się rzeczy postrzeganych przez postronnych jako godne potępienia”?",
+  "a": "Machiavelli <small>✔️</small>"
+ },
+ {
+  "tag": "Machiavelli",
+  "q": "[ucięte: treść pytania niewidoczna; z opcji wynika, że chodzi o stosunek cnót chrześcijańskich do polityki, najpewniej u Machiavellego]",
+  "a": "kiedy je łączymy z mechanizmami rządzącymi porządkiem politycznym, skutki dla życia społecznego są zawsze opłakane <small>✔️</small>"
+ },
+ {
+  "tag": "Hobbes",
+  "q": "Człowiek z natury swej dla Hobbesa jest?",
+  "a": "zły i w tym cechuje się jego pesymizm antropologiczny <small>✔️</small>"
+ },
+ {
+  "tag": "Hobbes",
+  "q": "Stan natury Hobbes określa jako?",
+  "a": "stan wojny każdego z każdym <small>✔️</small>"
+ },
+ {
+  "tag": "Hobbes",
+  "q": "Hobbes patrzy na politykę jak na?",
+  "a": "sferę konfliktu <small>✔️</small>"
+ },
+ {
+  "tag": "Hobbes",
+  "q": "Czy Hobbes kwestionuje Arystotelesa pojęcie człowieka jako zoon politikon?",
+  "a": "tak <small>✔️</small>"
+ },
+ {
+  "tag": "Hobbes",
+  "q": "Władza suwerena w „Lewiatanie” pochodzi od?",
+  "a": "umowy jednostek <small>✔️</small>"
+ },
+ {
+  "tag": "Hobbes",
+  "q": "Władza suwerena w „Lewiatanie” Hobbesa powinna być absolutna?",
+  "a": "tak <small>✔️</small>"
+ },
+ {
+  "tag": "Locke i liberalizm",
+  "q": "Locke inaczej niż Hobbes wyobrażał sobie konstrukcję umowy społecznej.",
+  "a": "prawda <small>✔️</small>"
+ },
+ {
+  "tag": "Locke i liberalizm",
+  "q": "U Locke'a umowa między jednostkami tworzy i społeczeństwo, i państwo?",
+  "a": "nie, państwo tworzy się wraz z umową zawartą między jednostkami a władcą <small>✔️</small>"
+ },
+ {
+  "tag": "Locke i liberalizm",
+  "q": "Jakiej władzy poddani są obywatele w społeczeństwie według Locke'a?",
+  "a": "tylko tej powołanej na mocy zgody we wspólnocie <small>✔️</small>"
+ },
+ {
+  "tag": "Locke i liberalizm",
+  "q": "Według Locke'a człowiek rodzi się z nieusuwalnym prawem do?",
+  "a": "życia, wolności, własności <small>✔️</small>"
+ },
+ {
+  "tag": "Locke i liberalizm",
+  "q": "Centralnym punktem dociekań tradycji liberalnej jest?",
+  "a": "jednostka <small>✔️</small>"
+ },
+ {
+  "tag": "Locke i liberalizm",
+  "q": "Pochwała autonomii, czyli stanu, w którym jednostka jest władna sama decydować o swoim życiu, kierując się rozumem, stanowi założenie?",
+  "a": "liberalizmu <small>✔️</small>"
+ },
+ {
+  "tag": "Oświecenie: Wolter i Rousseau",
+  "q": "Wolterowskie hasło „rozum-przyroda-ludzkość” oznacza?",
+  "a": "walkę z objawieniem i czynnikami nadprzyrodzonymi <small>✔️</small>"
+ },
+ {
+  "tag": "Oświecenie: Wolter i Rousseau",
+  "q": "Za co krytykuje cywilizację Rousseau?",
+  "a": "za podział na pana i niewolnika, bogatych i biednych <small>✔️</small>"
+ },
+ {
+  "tag": "Oświecenie: Wolter i Rousseau",
+  "q": "Według Rousseau „odrodzenie nauk i sztuk przyczyniło się do oczyszczenia obyczajów”?",
+  "a": "nie <small>✔️</small>"
+ },
+ {
+  "tag": "Oświecenie: Wolter i Rousseau",
+  "q": "Rousseau przeciw Hobbesowi głosi?",
+  "a": "że to natura stanowi instancję krytyczną dla człowieka <small>✔️</small>"
+ },
+ {
+  "tag": "Kant",
+  "q": "Ile było podstawowych pytań Kanta?",
+  "a": "cztery <small>✔️</small>"
+ },
+ {
+  "tag": "Kant",
+  "q": "Pytanie Kanta brzmi?",
+  "a": "jak na podstawie przedstawień możemy cokolwiek wiedzieć o rzeczach <small>✔️</small>"
+ },
+ {
+  "tag": "Kant",
+  "q": "Kantowskie pytanie o warunki możliwości samego poznania nazywamy?",
+  "a": "transcendentalnym <small>✔️</small>"
+ },
+ {
+  "tag": "Kant",
+  "q": "Poznanie rzeczywistości według Kanta jest?",
+  "a": "na miarę możliwości poznawczych człowieka <small>✔️</small>"
+ },
+ {
+  "tag": "Nietzsche",
+  "q": "Nienawiść Nietzschego do chrześcijaństwa wynika z?",
+  "a": "wpływu chrześcijaństwa na człowieka czyniącego go słabym, uległym, pokornym <small>✔️</small>"
+ },
+ {
+  "tag": "Nietzsche",
+  "q": "Co Nietzsche przeciwstawia nihilizmowi?",
+  "a": "przewartościowanie wszystkich wartości <small>✔️</small>"
+ },
+ {
+  "tag": "Nietzsche",
+  "q": "Prawda wedle Nietzschego jest?",
+  "a": "fikcją, która to fikcja stanowi interpretację będącą pewną perspektywą <small>✔️</small>"
+ },
+ {
+  "tag": "Nietzsche",
+  "q": "Czy można wyciągnąć wniosek, że moralność panów u Nietzschego wywiedziona jest z etyki starożytnych?",
+  "a": "tak <small>✔️</small>"
+ }
+];
+window.QUIZ = [
+ {
+  "q": "<small class=\"muted\">Czym jest filozofia (początki, źródła, paradygmaty)</small><br>Powstanie filozofii w Grecji zwykło obejmować się formułą?",
+  "o": [
+   "od logosu do mitu",
+   "od mitu do logosu",
+   "od zmysłów do rozumu"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Czym jest filozofia (początki, źródła, paradygmaty)</small><br>Jakie są źródła filozofii za Jaspersem?",
+  "o": [
+   "zdziwienie, zwątpienie, wstrząs",
+   "zdziwienie, zwątpienie, prawda",
+   "zdziwienie, zwątpienie, niewiedza"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Czym jest filozofia (początki, źródła, paradygmaty)</small><br>Filozofia polityki to?",
+  "o": [
+   "teoria polityki",
+   "refleksja nad tym, co polityczne",
+   "nauka o polityce"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Czym jest filozofia (początki, źródła, paradygmaty)</small><br>„Przedmiotem zainteresowania jest całość rzeczywistości”, do którego paradygmatu przypiszemy to zdanie?",
+  "o": [
+   "ontologicznego",
+   "mentalistycznego",
+   "lingwistycznego"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Czym jest filozofia (początki, źródła, paradygmaty)</small><br>Zwrot ku podmiotowi cechuje paradygmat?",
+  "o": [
+   "ontologiczny",
+   "mentalistyczny",
+   "językowy"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Czym jest filozofia (początki, źródła, paradygmaty)</small><br>Analizą różnych form dyskursu nie zajmuje się?",
+  "o": [
+   "paradygmat lingwistyczny",
+   "ontologia i epistemologia",
+   "filozofia języka"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Platon</small><br>Kto rządzić powinien w idealnej polis według Platona?",
+  "o": [
+   "rzemieślnicy",
+   "strażnicy",
+   "filozofowie"
+  ],
+  "c": 2,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Platon</small><br>Co oznacza dla Platona państwo idealne?",
+  "o": [
+   "sprawiedliwe",
+   "dobre",
+   "cnotliwe"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Platon</small><br>Idealne państwo Platona winno działać dla?",
+  "o": [
+   "dobra i szczęścia jednostki",
+   "dobra i szczęścia całości",
+   "dobra i szczęścia filozofów"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Platon</small><br>Idealną wspólnotę Platon widział jako ściśle powiązany system, który funkcjonuje jak?",
+  "o": [
+   "świat idei",
+   "żywy organizm",
+   "świat zewnętrzny"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Platon</small><br>Platon proponuje egalitarną koncepcję polityki?",
+  "o": [
+   "prawda",
+   "fałsz"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Starożytni Grecy a jednostka</small><br>Czy u starożytnych Greków możemy mówić o wolności jednostek, tj. swobodach jednostkowych?",
+  "o": [
+   "tak",
+   "nie"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Starożytni Grecy a jednostka</small><br>Indywidualizm jest wynalazkiem nowożytności?",
+  "o": [
+   "prawda",
+   "fałsz"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Machiavelli</small><br>Do kogo przypiszemy te słowa: „Interes państwa jest najważniejszy, w jego imię władca może dopuścić się rzeczy postrzeganych przez postronnych jako godne potępienia”?",
+  "o": [
+   "Machiavelli",
+   "Hobbes",
+   "Locke"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Machiavelli</small><br>[ucięte: treść pytania niewidoczna; z opcji wynika, że chodzi o stosunek cnót chrześcijańskich do polityki, najpewniej u Machiavellego]",
+  "o": [
+   "dlatego, że cnoty chrześcijańskie odrzucał w całości",
+   "kiedy je łączymy z mechanizmami rządzącymi porządkiem politycznym, skutki dla życia społecznego są zawsze opłakane",
+   "jest to fałsz, państwo trzeba podporządkować dobru wyższemu"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Hobbes</small><br>Człowiek z natury swej dla Hobbesa jest?",
+  "o": [
+   "istotą skłonną do pokoju, dialogu, kooperacji",
+   "zły i w tym cechuje się jego pesymizm antropologiczny",
+   "dobry, Hobbes jest optymistą antropologicznym"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Hobbes</small><br>Stan natury Hobbes określa jako?",
+  "o": [
+   "stan wojny najsilniejszego ze słabymi",
+   "stan wojny każdego z każdym",
+   "stan wojny z Bogiem"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Hobbes</small><br>Hobbes patrzy na politykę jak na?",
+  "o": [
+   "sferę kooperacji",
+   "sferę konfliktu",
+   "sferę konsensusu"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Hobbes</small><br>Czy Hobbes kwestionuje Arystotelesa pojęcie człowieka jako zoon politikon?",
+  "o": [
+   "tak",
+   "nie"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Hobbes</small><br>Władza suwerena w „Lewiatanie” pochodzi od?",
+  "o": [
+   "umowy jednostek",
+   "samego władcy",
+   "Boga"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Hobbes</small><br>Władza suwerena w „Lewiatanie” Hobbesa powinna być absolutna?",
+  "o": [
+   "tak",
+   "nie"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Locke i liberalizm</small><br>Locke inaczej niż Hobbes wyobrażał sobie konstrukcję umowy społecznej.",
+  "o": [
+   "prawda",
+   "fałsz"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Locke i liberalizm</small><br>U Locke'a umowa między jednostkami tworzy i społeczeństwo, i państwo?",
+  "o": [
+   "tak, jest to jeden akt",
+   "nie, państwo tworzy się wraz z umową zawartą między jednostkami a władcą",
+   "nie ma mowy u Locke'a o umowie społecznej"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1). (U Locke'a dwa etapy: najpierw jednostki tworzą społeczeństwo, potem społeczeństwo powierza władzę rządzącym. U Hobbesa to jeden akt.)"
+ },
+ {
+  "q": "<small class=\"muted\">Locke i liberalizm</small><br>Jakiej władzy poddani są obywatele w społeczeństwie według Locke'a?",
+  "o": [
+   "tylko tej powołanej na mocy zgody we wspólnocie",
+   "tylko tej powołanej z mocy jednej jednostki",
+   "danej przez Boga"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Locke i liberalizm</small><br>Według Locke'a człowiek rodzi się z nieusuwalnym prawem do?",
+  "o": [
+   "życia, wolności, równości",
+   "życia, wolności, własności",
+   "życia, wolności, tolerancji"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Locke i liberalizm</small><br>Centralnym punktem dociekań tradycji liberalnej jest?",
+  "o": [
+   "jednostka",
+   "wspólnota"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Locke i liberalizm</small><br>Pochwała autonomii, czyli stanu, w którym jednostka jest władna sama decydować o swoim życiu, kierując się rozumem, stanowi założenie?",
+  "o": [
+   "konserwatyzmu",
+   "liberalizmu",
+   "anarchizmu"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Oświecenie: Wolter i Rousseau</small><br>Wolterowskie hasło „rozum-przyroda-ludzkość” oznacza?",
+  "o": [
+   "walkę z objawieniem i czynnikami nadprzyrodzonymi",
+   "okiełznanie przyrody przez człowieka i zapanowanie nad nią",
+   "prawdę opartą na autorytecie"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Oświecenie: Wolter i Rousseau</small><br>Za co krytykuje cywilizację Rousseau?",
+  "o": [
+   "Rousseau nie jest krytykiem cywilizacji",
+   "za podział na pana i niewolnika, bogatych i biednych",
+   "za postęp i melioryzm"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Oświecenie: Wolter i Rousseau</small><br>Według Rousseau „odrodzenie nauk i sztuk przyczyniło się do oczyszczenia obyczajów”?",
+  "o": [
+   "tak",
+   "nie"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Oświecenie: Wolter i Rousseau</small><br>Rousseau przeciw Hobbesowi głosi?",
+  "o": [
+   "powrót do stanu natury",
+   "że to natura stanowi instancję krytyczną dla człowieka",
+   "że natura nie jest stanem zwierzęcym, przed językiem, przed rozumem"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Kant</small><br>Ile było podstawowych pytań Kanta?",
+  "o": [
+   "[ucięte]",
+   "cztery",
+   "nie było ich w ogóle"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1). (Co mogę wiedzieć? Co powinienem czynić? Czego mogę się spodziewać? Czym jest człowiek?)"
+ },
+ {
+  "q": "<small class=\"muted\">Kant</small><br>Pytanie Kanta brzmi?",
+  "o": [
+   "jak od przedmiotu poznania można przejść do podmiotu poznającego",
+   "jak na podstawie rzeczy możemy dojść do przedstawienia",
+   "jak na podstawie przedstawień możemy cokolwiek wiedzieć o rzeczach"
+  ],
+  "c": 2,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Kant</small><br>Kantowskie pytanie o warunki możliwości samego poznania nazywamy?",
+  "o": [
+   "transcendentnym",
+   "transcendentalnym",
+   "transferującym"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Kant</small><br>Poznanie rzeczywistości według Kanta jest?",
+  "o": [
+   "idealne, doskonałe, prawdziwe",
+   "na miarę możliwości poznawczych człowieka",
+   "ukazaniem rzeczy samych w sobie"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Nietzsche</small><br>Nienawiść Nietzschego do chrześcijaństwa wynika z?",
+  "o": [
+   "wpływu chrześcijaństwa na człowieka czyniącego go słabym, uległym, pokornym",
+   "jego pesymizmu",
+   "ograniczenia afirmacji życia"
+  ],
+  "c": 0,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Nietzsche</small><br>Co Nietzsche przeciwstawia nihilizmowi?",
+  "o": [
+   "nic, Nietzsche jest nihilistą",
+   "prawdę absolutną",
+   "przewartościowanie wszystkich wartości"
+  ],
+  "c": 2,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Nietzsche</small><br>Prawda wedle Nietzschego jest?",
+  "o": [
+   "związana z objawieniem i Bogiem, jest absolutna, pewna, niepodważalna",
+   "empirycznie dowodzona",
+   "fikcją, która to fikcja stanowi interpretację będącą pewną perspektywą"
+  ],
+  "c": 2,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ },
+ {
+  "q": "<small class=\"muted\">Nietzsche</small><br>Czy można wyciągnąć wniosek, że moralność panów u Nietzschego wywiedziona jest z etyki starożytnych?",
+  "o": [
+   "nie",
+   "tak"
+  ],
+  "c": 1,
+  "w": "✔️ zaliczone w wynikach (1/1)."
+ }
+];
+</script>
+<script src="../_zeszyt/zeszyt.js"></script>
+</body>
+</html>

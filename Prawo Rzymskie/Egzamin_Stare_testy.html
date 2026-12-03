@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prawo rzymskie: stare testy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_zeszyt/zeszyt.css">
+<script>try{var p=JSON.parse(localStorage.getItem("zeszyt.paper"));if(p)document.documentElement.setAttribute("data-paper",p);var t=JSON.parse(localStorage.getItem("zeszyt.theme"));if(t&&t!=="auto")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body>
+<header class="toolbar">
+  <div class="crumbs"><a href="../index.html">Zeszyt</a> <span>/</span> <a href="index.html">Prawo rzymskie</a> <span>/</span> Stare testy</div>
+  <div class="switch" id="paper-switch"><b>Tło:</b></div>
+  <div class="switch" id="theme-switch"><b>Motyw:</b></div>
+</header>
+
+<main class="page">
+  <h1>Stare testy <span class="egz">EGZ</span></h1>
+  <p class="subtitle">Prawo rzymskie · rocznik 2025/26 · 20 pytań zamkniętych</p>
+  <div class="box egz-box">
+<p><b>Źródła:</b> 4 zrzuty ekranu jednego dokumentu Word (rok 2025/26, widoczne znaki ¶) z odpowiedziami podświetlonymi na żółto. Razem pyt. 1–20 jednego testu, bez powtórek między zdjęciami.</p>
+<p><b>Unikalnych pytań: 20.</b> Wszystkie podświetlenia sprawdziłem z wiedzą podręcznikową: żadne nie budzi wątpliwości.</p>
+<p>---</p>
+  </div>
+  <div class="box"><p><b>Znaczniki w wyjaśnieniach:</b> 🔑 klucz prowadzącego · ✔️ zaliczone 1/1 · 🖍️ zaznaczył student (sprawdzone) · 🤔 brak zaznaczenia, odpowiedź dopisana z wiedzy · ⚠️ wątpliwe albo źródła się różnią. Tu: 0 × 🤔, 0 × ⚠️.</p>
+  <p><a href="#test">Test</a> (wszystkie pytania zamknięte, odpowiedź i wyjaśnienie po kliknięciu) · <a href="#fiszki-sekcja">Fiszki</a> (pytanie → odpowiedź, filtr po temacie)</p></div>
+
+  <!-- ================= FISZKI ================= -->
+  <h2 id="fiszki-sekcja">Fiszki</h2>
+  <p class="muted">Kliknij kartę albo naciśnij spację, żeby ją odwrócić. Strzałki ← → przełączają karty.</p>
+  <div id="fiszki"></div>
+
+  <!-- ================= TEST ================= -->
+  <h2 id="test">Mini-test</h2>
+  <p class="quiz-score" id="quiz-score">Kliknij odpowiedź.</p>
+  <div class="quiz" id="quiz"></div>
+  <button type="button" class="quiz-reset" id="quiz-reset">↺ Od nowa</button>
+
+  <footer>Źródło: zdjęcia testów i formularzy z rocznika 2025/26, przepisane 3.12.2026. Odpowiedzi 🤔 sprawdź z wykładem.</footer>
+</main>
+
+<script>
+window.FISZKI = [
+ {
+  "tag": "Okresy rozwoju prawa rzymskiego",
+  "q": "Podokres prawa justyniańskiego wyróżniamy w okresie historycznego rozwoju prawa rzymskiego: umieszczony został w okresie: (pyt. 6)",
+  "a": "poklasycznym <small>🖍️</small>"
+ },
+ {
+  "tag": "Osoby: status, zdolność, wolność",
+  "q": "Osoby <i>in mancipio</i> należały w starożytnym Rzymie do grupy osób określanych jako: (pyt. 1)",
+  "a": "półwolni <small>🖍️</small>"
+ },
+ {
+  "tag": "Osoby: status, zdolność, wolność",
+  "q": "W prawie rzymskim <i>puberes minores</i> należały do grupy osób: (pyt. 2)",
+  "a": "dojrzałych poniżej 25 roku życia <small>🖍️</small>"
+ },
+ {
+  "tag": "Osoby: status, zdolność, wolność",
+  "q": "Co do zasady, jeżeli obywatel rzymski dostał się do niewoli nieprzyjacielskiej, to: (pyt. 13)",
+  "a": "tracił, ale w chwili powrotu z niewoli wszystkie prawa odzyskiwał automatycznie <small>🖍️</small>"
+ },
+ {
+  "tag": "Osoby: status, zdolność, wolność",
+  "q": "<i>Manumissio censu</i> oznaczało wyzwolenie niewolnika poprzez: (pyt. 15)",
+  "a": "wpis na listę obywateli rzymskich <small>🖍️</small>"
+ },
+ {
+  "tag": "Osoby: status, zdolność, wolność",
+  "q": "<i>Conubium</i> w prawie rzymskim oznaczało: (pyt. 16)",
+  "a": "prawną zdolność zawarcia małżeństwa zgodnie z <i>ius civile</i> <small>🖍️</small>"
+ },
+ {
+  "tag": "Rodzina",
+  "q": "Struktura starorzymskiej rodziny oparta na pokrewieństwie krwi to: (pyt. 5)",
+  "a": "kognacja (<i>cognatio</i>) <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: sądy, strony, właściwość",
+  "q": "Możność występowania w ogóle w procesie rzymskim jako strona procesowa: (pyt. 3)",
+  "a": "oznaczała zdolność procesową <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: sądy, strony, właściwość",
+  "q": "Sąd decemwiralny to sąd kolegialny składający się ze: (pyt. 4)",
+  "a": "dziesięciu sędziów <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: sądy, strony, właściwość",
+  "q": "Zasada <i>actor sequitur forum rei</i> wyznacza właściwość: (pyt. 7)",
+  "a": "miejscową <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: sądy, strony, właściwość",
+  "q": "W rzymskim procesie zwyczajnym <i>procurator</i> był: (pyt. 20)",
+  "a": "zastępcą procesowym ustanawianym nieformalnie, składającym zabezpieczenie <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: przebieg, skarga, wyrok, egzekucja",
+  "q": "Skargę (<i>actio</i>) w rzymskim procesie cywilnym należy rozumieć: (pyt. 9)",
+  "a": "zarówno jako powództwo jak i uprawnienie (roszczenie) <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: przebieg, skarga, wyrok, egzekucja",
+  "q": "<i>Apud iudicem</i> w procesie rzymskim zwyczajnym oznaczało: (pyt. 14)",
+  "a": "postępowanie przed sędzią <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: przebieg, skarga, wyrok, egzekucja",
+  "q": "W procesie rzymskim zwyczajnym (legisakcyjnym i formułkowym) tzw. konsumpcja skargi powodowej (litis contestatio) oznaczała, że: (pyt. 11)",
+  "a": "powód nie mógł w tej samej sprawie w przyszłości wnieść powództwa <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: przebieg, skarga, wyrok, egzekucja",
+  "q": "Postępowanie w rzymskim procesie cywilnym nadzwyczajnym (kognicyjnym) było postępowaniem: (pyt. 12)",
+  "a": "jednolitym <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: przebieg, skarga, wyrok, egzekucja",
+  "q": "Wyrok w procesie kognicyjnym był: (pyt. 17)",
+  "a": "sporządzany na piśmie i ogłaszany na publicznym posiedzeniu sądu <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: przebieg, skarga, wyrok, egzekucja",
+  "q": "W procesie rzymskim apelacja była dopuszczalna w procesie: (pyt. 8)",
+  "a": "kognicyjnym <small>🖍️</small>"
+ },
+ {
+  "tag": "Proces cywilny: przebieg, skarga, wyrok, egzekucja",
+  "q": "W procesie legisakcyjnym postępowanie egzekucyjne przez tzw. przyłożenie ręki oznaczało: (pyt. 10)",
+  "a": "możliwość przeprowadzenia egzekucji na osobie zasądzonego <small>🖍️</small>"
+ },
+ {
+  "tag": "Zobowiązania",
+  "q": "Kontrakt powstały, jak pisał Gajus, „z zapytania i odpowiedzi” zaliczany był do kontraktów: (pyt. 18)",
+  "a": "werbalnych <small>🖍️</small>"
+ },
+ {
+  "tag": "Zobowiązania",
+  "q": "Wyrządzenie szkody wskutek wyrzucenia lub wylania z budynku było źródłem zobowiązania z: (pyt. 19)",
+  "a": "jak gdyby z deliktu <small>🖍️</small>"
+ }
+];
+window.QUIZ = [
+ {
+  "q": "<small class=\"muted\">Okresy rozwoju prawa rzymskiego</small><br>Podokres prawa justyniańskiego wyróżniamy w okresie historycznego rozwoju prawa rzymskiego: umieszczony został w okresie: (pyt. 6)",
+  "o": [
+   "przedklasycznym",
+   "klasycznym",
+   "poklasycznym"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie."
+ },
+ {
+  "q": "<small class=\"muted\">Osoby: status, zdolność, wolność</small><br>Osoby <i>in mancipio</i> należały w starożytnym Rzymie do grupy osób określanych jako: (pyt. 1)",
+  "o": [
+   "wyzwoleńcy",
+   "półwolni",
+   "wolni"
+  ],
+  "c": 1,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie."
+ },
+ {
+  "q": "<small class=\"muted\">Osoby: status, zdolność, wolność</small><br>W prawie rzymskim <i>puberes minores</i> należały do grupy osób: (pyt. 2)",
+  "o": [
+   "dojrzałych powyżej 25 roku życia",
+   "dojrzałych poniżej 25 roku życia",
+   "niedojrzałych"
+  ],
+  "c": 1,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie."
+ },
+ {
+  "q": "<small class=\"muted\">Osoby: status, zdolność, wolność</small><br>Co do zasady, jeżeli obywatel rzymski dostał się do niewoli nieprzyjacielskiej, to: (pyt. 13)",
+  "o": [
+   "tracił zdolność prawną, tj. wszystkie swoje prawa",
+   "nie tracił swoich praw",
+   "tracił, ale w chwili powrotu z niewoli wszystkie prawa odzyskiwał automatycznie"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (ius postliminii)"
+ },
+ {
+  "q": "<small class=\"muted\">Osoby: status, zdolność, wolność</small><br><i>Manumissio censu</i> oznaczało wyzwolenie niewolnika poprzez: (pyt. 15)",
+  "o": [
+   "wpis na listę obywateli rzymskich",
+   "dopuszczenie do stołu",
+   "ustne oświadczenie właściciela o nadaniu wolności w obecności świadków"
+  ],
+  "c": 0,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie."
+ },
+ {
+  "q": "<small class=\"muted\">Osoby: status, zdolność, wolność</small><br><i>Conubium</i> w prawie rzymskim oznaczało: (pyt. 16)",
+  "o": [
+   "zdolność do występowania przed sądem",
+   "prawną zdolność zawarcia małżeństwa zgodnie z <i>ius civile</i>",
+   "zdolność do sprawowania wysokich urzędów w państwie"
+  ],
+  "c": 1,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie."
+ },
+ {
+  "q": "<small class=\"muted\">Rodzina</small><br>Struktura starorzymskiej rodziny oparta na pokrewieństwie krwi to: (pyt. 5)",
+  "o": [
+   "agnacja (<i>agnatio</i>)",
+   "kognacja (<i>cognatio</i>)",
+   "<i>contubernium</i>"
+  ],
+  "c": 1,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (agnacja = więź oparta na władzy ojcowskiej)"
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: sądy, strony, właściwość</small><br>Możność występowania w ogóle w procesie rzymskim jako strona procesowa: (pyt. 3)",
+  "o": [
+   "zależała od prorogacji sądu",
+   "oznaczała legitymację procesową",
+   "oznaczała zdolność procesową"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (legitymacja dotyczy konkretnej sprawy)"
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: sądy, strony, właściwość</small><br>Sąd decemwiralny to sąd kolegialny składający się ze: (pyt. 4)",
+  "o": [
+   "stu sędziów",
+   "dziesięciu sędziów",
+   "od trzech do jedenastu sędziów"
+  ],
+  "c": 1,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (decemviri stlitibus iudicandis; sto sędziów = centumwirowie)"
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: sądy, strony, właściwość</small><br>Zasada <i>actor sequitur forum rei</i> wyznacza właściwość: (pyt. 7)",
+  "o": [
+   "rzeczową",
+   "miejscową",
+   "szczególną, odstępstwo od zasady"
+  ],
+  "c": 1,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (powód idzie do sądu pozwanego)"
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: sądy, strony, właściwość</small><br>W rzymskim procesie zwyczajnym <i>procurator</i> był: (pyt. 20)",
+  "o": [
+   "zastępcą procesowym ustanawianym nieformalnie, składającym zabezpieczenie",
+   "zastępcą procesowym ustanawianym formalne, nieskładającym zabezpieczenia",
+   "zastępcą procesowym ustanawianym nieformalnie i nieskładającym zabezpieczenia"
+  ],
+  "c": 0,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (cognitor był ustanawiany formalnie i nie składał zabezpieczenia)"
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: przebieg, skarga, wyrok, egzekucja</small><br>Skargę (<i>actio</i>) w rzymskim procesie cywilnym należy rozumieć: (pyt. 9)",
+  "o": [
+   "wyłącznie jako powództwo (czynność procesową)",
+   "wyłącznie jako uprawnienie (roszczenie), którego można było dochodzić przed sądem",
+   "zarówno jako powództwo jak i uprawnienie (roszczenie)"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie."
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: przebieg, skarga, wyrok, egzekucja</small><br><i>Apud iudicem</i> w procesie rzymskim zwyczajnym oznaczało: (pyt. 14)",
+  "o": [
+   "postępowanie przed magistraturą",
+   "postępowanie egzekucyjne",
+   "postępowanie przed sędzią"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (in iure = przed magistratem/pretorem)"
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: przebieg, skarga, wyrok, egzekucja</small><br>W procesie rzymskim zwyczajnym (legisakcyjnym i formułkowym) tzw. konsumpcja skargi powodowej (litis contestatio) oznaczała, że: (pyt. 11)",
+  "o": [
+   "powód w każdym czasie w tej samej sprawie mógł wnieść powództwo",
+   "o wniesieniu powództwa decydował pretor",
+   "powód nie mógł w tej samej sprawie w przyszłości wnieść powództwa"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (bis de eadem re ne sit actio)"
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: przebieg, skarga, wyrok, egzekucja</small><br>Postępowanie w rzymskim procesie cywilnym nadzwyczajnym (kognicyjnym) było postępowaniem: (pyt. 12)",
+  "o": [
+   "jednolitym",
+   "składającym się z dwóch faz",
+   "składającym się z trzech faz"
+  ],
+  "c": 0,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (proces zwyczajny był dwufazowy: in iure i apud iudicem)"
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: przebieg, skarga, wyrok, egzekucja</small><br>Wyrok w procesie kognicyjnym był: (pyt. 17)",
+  "o": [
+   "ogłaszany ustnie",
+   "sporządzany na piśmie i ogłaszany na publicznym posiedzeniu sądu",
+   "zapisany na drewnianej tablicy i wywieszany w miejscu publicznym"
+  ],
+  "c": 1,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie."
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: przebieg, skarga, wyrok, egzekucja</small><br>W procesie rzymskim apelacja była dopuszczalna w procesie: (pyt. 8)",
+  "o": [
+   "legisakcyjnym",
+   "formułkowym",
+   "kognicyjnym"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie."
+ },
+ {
+  "q": "<small class=\"muted\">Proces cywilny: przebieg, skarga, wyrok, egzekucja</small><br>W procesie legisakcyjnym postępowanie egzekucyjne przez tzw. przyłożenie ręki oznaczało: (pyt. 10)",
+  "o": [
+   "możliwość przeprowadzenia egzekucji na majątku zasądzonego",
+   "możliwość przeprowadzenia egzekucji zarówno na majątku jaki i na osobie zasądzonego",
+   "możliwość przeprowadzenia egzekucji na osobie zasądzonego"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (legis actio per manus iniectionem)"
+ },
+ {
+  "q": "<small class=\"muted\">Zobowiązania</small><br>Kontrakt powstały, jak pisał Gajus, „z zapytania i odpowiedzi” zaliczany był do kontraktów: (pyt. 18)",
+  "o": [
+   "literalnych",
+   "werbalnych",
+   "konsensualnych"
+  ],
+  "c": 1,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (stypulacja)"
+ },
+ {
+  "q": "<small class=\"muted\">Zobowiązania</small><br>Wyrządzenie szkody wskutek wyrzucenia lub wylania z budynku było źródłem zobowiązania z: (pyt. 19)",
+  "o": [
+   "jak gdyby kontraktu",
+   "deliktu",
+   "jak gdyby z deliktu"
+  ],
+  "c": 2,
+  "w": "🖍️ zaznaczone przez studenta, sprawdzone merytorycznie. (actio de effusis vel deiectis, quasi ex delicto)"
+ }
+];
+</script>
+<script src="../_zeszyt/zeszyt.js"></script>
+</body>
+</html>
